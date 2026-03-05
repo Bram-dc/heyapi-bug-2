@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"module": "ESNext",
+		"moduleResolution": "Bundler",
+		"strict": true,
+		"noEmit": true,
+		"noImplicitAny": true,
+		"noUnusedLocals": true,
+		"strictNullChecks": true,
+		"noFallthroughCasesInSwitch": true,
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+		"strictPropertyInitialization": false,
+		"forceConsistentCasingInFileNames": true
+	},
+	"include": ["./generated", "test.ts"],
+	"exclude": ["node_modules"]
+}
